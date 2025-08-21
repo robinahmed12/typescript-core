@@ -43,6 +43,4 @@ console.log(box2.content);
 
 
 
-// 
-
  
